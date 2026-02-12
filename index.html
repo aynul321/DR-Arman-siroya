@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. Siroya Arman - Experienced Homeopathic Consultant at Izhan Clinic, Deesa. Specializing in natural healing, skin allergies, migraine, joint pain, thyroid, and women's health.">
+    <meta name="keywords" content="homeopathy, Dr. Siroya Arman, Izhan Clinic, Deesa, natural treatment, BHMS doctor">
+    <title>Dr. Siroya Arman (BHMS) - Izhan Clinic | Homeopathic Consultant</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #2E8B57;
+            --primary-dark: #236B43;
+            --primary-light: #3FA76E;
+            --accent: #25D366;
+            --bg-light: #F4F9F9;
+            --white: #FFFFFF;
+            --text-dark: #1A1A1A;
+            --text-gray: #666666;
+            --shadow: 0 10px 40px rgba(46, 139, 87, 0.08);
+            --shadow-hover: 0 15px 50px rgba(46, 139, 87, 0.15);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: var(--white);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, var(--bg-light) 0%, var(--white) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(46, 139, 87, 0.03) 0%, rgba(46, 139, 87, 0.08) 100%);
+            clip-path: polygon(30% 0, 100% 0, 100% 100%, 0% 100%);
+            z-index: 0;
+        }
+        
+        .hero::after {
+            content: '⚕';
+            position: absolute;
+            font-size: 400px;
+            color: rgba(46, 139, 87, 0.03);
+            top: 50%;
+            right: -100px;
+            transform: translateY(-50%);
+            z-index: 0;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .hero-image {
+            position: relative;
+            animation: fadeIn 1s ease;
+        }
+        
+        .doctor-photo {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 30px;
+            box-shadow: var(--shadow-hover);
+            border: 8px solid var(--white);
+            transition: transform 0.5s ease;
+        }
+        
+        .doctor-photo:hover {
+            transform: scale(1.02);
+        }
+        
+        .hero-text {
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero-text h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        
+        .qualification {
+            color: var(--primary);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .tagline {
+            font-size: 1.3rem;
+            color: var(--text-gray);
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--accent);
+            color: var(--white);
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background: #1fc158;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.4);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 100px 20px;
+        }
+        
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-gray);
+            margin-bottom: 60px;
+            font-size: 1.1rem;
+            font-weight: 300;
+        }
+        
+        /* About Section */
+        .about {
+            background: var(--white);
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--text-gray);
+        }
+        
+        .about-content p {
+            margin-bottom: 20px;
+        }
+        
+        .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        /* Specialization Section */
+        .specialization {
+            background: var(--bg-light);
+        }
+        
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .spec-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .spec-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        
+        .spec-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .spec-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .spec-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            filter: grayscale(20%);
+        }
+        
+        .spec-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+        
+        /* Why Choose Section */
+        .why-choose {
+            background: var(--white);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 30px;
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.5rem;
+            box-shadow: 0 8px 25px rgba(46, 139, 87, 0.2);
+            animation: pulse 3s ease-in-out infinite;
+        }
+        
+        .feature-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+        
+        .feature-item p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+        
+        /* Appointment Form */
+        .appointment {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+        }
+        
+        .appointment .section-title,
+        .appointment .section-subtitle {
+            color: var(--white);
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 50px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 12px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            background: rgba(255, 255, 255, 0.95);
+            transition: all 0.3s ease;
+            color: var(--text-dark);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--white);
+            background: var(--white);
+            box-shadow: 0 5px 20px rgba(255, 255, 255, 0.2);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        /* Clinic Info */
+        .clinic-info {
+            background: var(--bg-light);
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1000px;
+            margin: 0 auto;
+            align-items: start;
+        }
+        
+        .info-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+        
+        .info-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--primary);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: var(--bg-light);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        .info-item:hover {
+            background: rgba(46, 139, 87, 0.08);
+            transform: translateX(5px);
+        }
+        
+        .info-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            min-width: 30px;
+        }
+        
+        .info-text strong {
+            display: block;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .info-text p {
+            color: var(--text-gray);
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary);
+            box-shadow: var(--shadow);
+        }
+        
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--accent);
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.6);
+        }
+        
+        .whatsapp-float svg {
+            width: 35px;
+            height: 35px;
+            fill: var(--white);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: var(--white);
+            padding: 60px 20px 30px;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--primary-light);
+        }
+        
+        .footer-contact {
+            font-size: 1.2rem;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .footer-contact a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-contact a:hover {
+            color: var(--primary-light);
+        }
+        
+        .footer-bottom {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            
+            .doctor-photo {
+                max-width: 350px;
+                margin: 0 auto;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .hero {
+                padding: 60px 20px;
+            }
+            
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+            
+            .qualification {
+                font-size: 1.1rem;
+            }
+            
+            .tagline {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .spec-grid,
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-container {
+                padding: 30px 20px;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 60px 20px;
+            }
+            
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .whatsapp-float svg {
+                width: 28px;
+                height: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="https://i.ibb.co/yFKWMg1s/Whats-App-Image-2026-02-12-at-10-36-55-AM.jpg" alt="Dr. Siroya Arman" class="doctor-photo">
+                </div>
+                <div class="hero-text">
+                    <h1>Dr. Siroya Arman</h1>
+                    <span class="qualification">BHMS</span>
+                    <p class="tagline">Experienced Homeopathic Consultant</p>
+                    <a href="https://wa.me/917984544677?text=Hello%20Dr.%20Siroya%2C%20I%20would%20like%20to%20book%20an%20appointment" class="cta-button" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Book Appointment on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">About Dr. Siroya Arman</h2>
+            <div class="about-content animate-on-scroll">
+                <p>
+                    With years of dedicated practice in homeopathic medicine, Dr. Siroya Arman believes in treating the <span class="highlight">root cause</span> rather than just the symptoms. At Izhan Clinic, we focus on providing <span class="highlight">safe, natural, and holistic healing</span> that works in harmony with your body's natural processes.
+                </p>
+                <p>
+                    Our approach combines classical homeopathy with modern diagnostic understanding to deliver <span class="highlight">personalized treatment plans</span> that address your unique health needs. We believe in empowering patients through natural medicine that promotes long-term wellness without side effects.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialization Section -->
+    <section class="specialization">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Our Specializations</h2>
+            <p class="section-subtitle animate-on-scroll">Comprehensive homeopathic care for various health conditions</p>
+            <div class="spec-grid">
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">🌿</div>
+                    <h3>Skin & Allergy</h3>
+                    <p>Natural treatment for eczema, psoriasis, acne, and allergic conditions</p>
+                </div>
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">🧠</div>
+                    <h3>Migraine & Headache</h3>
+                    <p>Effective relief from chronic migraines and headache disorders</p>
+                </div>
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">🦴</div>
+                    <h3>Joint Pain</h3>
+                    <p>Holistic management of arthritis, joint pain, and mobility issues</p>
+                </div>
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">🔬</div>
+                    <h3>Thyroid</h3>
+                    <p>Balanced approach to thyroid disorders and hormonal health</p>
+                </div>
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">💊</div>
+                    <h3>Gastric Issues</h3>
+                    <p>Safe treatment for acidity, IBS, constipation, and digestive problems</p>
+                </div>
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">👶</div>
+                    <h3>Women & Child Health</h3>
+                    <p>Comprehensive care for women's health and pediatric conditions</p>
+                </div>
+                <div class="spec-card animate-on-scroll">
+                    <div class="spec-icon">🧘</div>
+                    <h3>Stress & Anxiety</h3>
+                    <p>Natural healing for mental wellness and emotional balance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Why Choose Izhan Clinic</h2>
+            <p class="section-subtitle animate-on-scroll">Your trusted partner in natural healing</p>
+            <div class="features-grid">
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Experienced BHMS Doctor</h3>
+                    <p>Qualified homeopathic physician with proven expertise</p>
+                </div>
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">💚</div>
+                    <h3>Personalized Treatment</h3>
+                    <p>Individualized care tailored to your specific needs</p>
+                </div>
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Fees</h3>
+                    <p>Quality healthcare that doesn't burden your pocket</p>
+                </div>
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Trusted by Patients</h3>
+                    <p>Hundreds of satisfied patients and success stories</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Book Your Appointment</h2>
+            <p class="section-subtitle animate-on-scroll">Take the first step towards natural healing</p>
+            <div class="form-container animate-on-scroll">
+                <form id="appointmentForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age">Age *</label>
+                            <input type="number" id="age" name="age" required placeholder="Your age">
+                        </div>
+                        <div class="form-group">
+                            <label for="gender">Gender *</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="problem">Describe Your Problem *</label>
+                        <textarea id="problem" name="problem" required placeholder="Please describe your health concern..."></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" style="width: 100%; justify-content: center;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Send Appointment Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Information -->
+    <section class="clinic-info">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Visit Izhan Clinic</h2>
+            <p class="section-subtitle animate-on-scroll">We're here to help you heal naturally</p>
+            <div class="info-grid">
+                <div class="info-card animate-on-scroll">
+                    <h3>
+                        <span>📍</span>
+                        Clinic Details
+                    </h3>
+                    <div class="info-item">
+                        <div class="info-icon">🏥</div>
+                        <div class="info-text">
+                            <strong>Clinic Name</strong>
+                            <p>Izhan Clinic</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <strong>Address</strong>
+                            <p>Deesa – Patan Highway</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <strong>Contact Number</strong>
+                            <p><a href="tel:+917984544677" style="color: var(--primary); text-decoration: none;">+91 79845 44677</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-text">
+                            <strong>Consultation Timings</strong>
+                            <p>Morning: 8:00 AM – 2:00 PM<br>Evening: 4:00 PM – 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card animate-on-scroll">
+                    <h3>
+                        <span>🗺️</span>
+                        Location Map
+                    </h3>
+                    <div class="map-placeholder">
+                        📍
+                    </div>
+                    <p style="margin-top: 20px; text-align: center; color: var(--text-gray);">
+                        Located on Deesa – Patan Highway<br>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Izhan+Clinic+Deesa+Patan+Highway" target="_blank" style="color: var(--primary); text-decoration: none; font-weight: 600;">
+                            Get Directions →
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917984544677?text=Hello%20Dr.%20Siroya%2C%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Izhan Clinic</div>
+            <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 10px;">Natural Healing • Holistic Care • Trusted Expertise</p>
+            <div class="footer-contact">
+                📞 <a href="tel:+917984544677">+91 79845 44677</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Izhan Clinic. All rights reserved. | Dr. Siroya Arman (BHMS)</p>
+                <p style="margin-top: 10px; font-size: 0.85rem;">Deesa – Patan Highway</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.animation = 'fadeInUp 0.8s ease forwards';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.animationDelay = `${index * 0.1}s`;
+            observer.observe(el);
+        });
+
+        // Form Submission
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const age = document.getElementById('age').value;
+            const gender = document.getElementById('gender').value;
+            const phone = document.getElementById('phone').value;
+            const problem = document.getElementById('problem').value;
+            
+            const message = `*New Appointment Request*%0A%0A*Name:* ${name}%0A*Age:* ${age}%0A*Gender:* ${gender}%0A*Phone:* ${phone}%0A*Problem:* ${problem}`;
+            
+            const whatsappUrl = `https://wa.me/917984544677?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
